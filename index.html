@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MYST</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="top">
+    <button class="logo" id="logo" data-go="/welcome" aria-label="MYST home">
+      <span class="logo__cat" id="logoCat"></span><span>MYST</span>
+    </button>
+    <div class="top__right">
+      <div class="who" id="who" hidden></div>
+      <div class="points" id="pointsPill" hidden aria-live="polite"></div>
+      <button class="lang" id="langBtn">عربي</button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="foot">
+    <button class="link" id="aboutBtn">About MYST</button>
+    <button class="link" id="resetBtn">Reset demo</button>
+  </footer>
+
+  <dialog id="about"><h2></h2><p></p><button class="btn"></button></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js?v=2"></script>
+  <script src="js/i18n.js?v=2"></script>
+  <script src="js/art.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
