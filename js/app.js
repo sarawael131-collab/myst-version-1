@@ -1,5 +1,5 @@
 /* MYST prototype: screens, navigation and saved progress. */
-const STORE = 'myst-prototype-v1';
+const STORE = 'myst-online-version-1';
 
 function freshState() {
   return { lang: 'en', profiles: { Mimi: JSON.parse(JSON.stringify(DEMO_PROFILE)) }, current: null, pending: null };
